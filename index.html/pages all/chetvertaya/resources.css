@@ -1,0 +1,359 @@
+/* ========== ОБЩИЕ СТИЛИ И СБРОС ========== */
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Press Start 2P', 'Courier New', monospace;
+    background: #0d0c0a;
+    color: #f0e6d0;
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+p {
+    line-height: 1.7;
+    color: #e2d7c5;
+}
+
+.container {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ========== ХЕДЕР (MENU) ========== */
+header {
+    background-image: url('https://i.pinimg.com/736x/fe/3b/aa/fe3baaa01a6c3049fef5a09232262d23.jpg');
+    background-repeat: repeat;
+    background-size: auto;
+    image-rendering: pixelated;
+    border-bottom: 6px solid #5a4a2a;
+    box-shadow: 0 6px 0 #0a0a0a;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.65);
+    pointer-events: none;
+}
+
+.header__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px 0;
+    position: relative;
+    z-index: 2;
+    gap: 15px;
+}
+
+.header__logo {
+    font-size: 18px;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 6px 14px;
+    border: 3px solid #6b5a3e;
+}
+
+.header__logo a {
+    color: #ffdd88;
+    text-decoration: none;
+    text-shadow: 3px 3px 0 #000;
+}
+
+.nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.nav__link {
+    color: #e8dcc8;
+    text-decoration: none;
+    padding: 10px 15px;
+    background: #2a241e;
+    border: 3px solid #6b5a3e;
+    border-bottom-color: #3a2e22;
+    border-right-color: #3a2e22;
+    font-size: 11px;
+    font-weight: bold;
+    box-shadow: inset -2px -2px 0 #1a1612;
+}
+
+.nav__link:hover {
+    background: #3d352c;
+    color: #ffefc0;
+}
+
+.nav__link.active {
+    background: #3a8a7b; /* Опрятный бирюзовый оттенок под цвет призмарина */
+    color: #ffdd88;
+    border-color: #5aaa9a;
+    border-bottom-color: #1a4a3e;
+    border-right-color: #1a4a3e;
+    text-shadow: 2px 2px 0 #0a2a22;
+}
+
+/* ========== СЕКЦИЯ MAIN (Фон: Каменная кладка) ========== */
+main {
+    background-image: url('https://i.pinimg.com/736x/fe/3b/aa/fe3baaa01a6c3049fef5a09232262d23.jpg');
+    background-repeat: repeat;
+    background-size: auto;
+    image-rendering: pixelated;
+    padding: 40px 0 60px;
+    position: relative;
+    z-index: 1;
+}
+
+main::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(16, 18, 22, 0.88); /* Темно-серый оверлей шахты */
+    pointer-events: none;
+    z-index: 0;
+}
+
+main .container {
+    position: relative;
+    z-index: 2;
+}
+
+h1 {
+    font-size: 22px;
+    color: #ffe0a0;
+    text-shadow: 4px 4px 0 #000;
+}
+
+h2 {
+    font-size: 18px;
+    color: #ffbb55;
+    border-left: 8px solid #3a8a7b;
+    padding-left: 15px;
+    text-shadow: 2px 2px 0 #000;
+}
+
+/* ========== БЛОКИ-КОНТЕЙНЕРЫ ========== */
+.hero-text-box {
+    background: rgba(12, 10, 8, 0.85);
+    padding: 25px;
+    border: 4px solid #8a6a4a;
+    border-top-color: #caaa7a;
+    border-left-color: #caaa7a;
+    box-shadow: 5px 5px 0 #000;
+}
+
+.container1, .container5 {
+    background: rgba(22, 19, 16, 0.94);
+    border: 4px solid #6b5a3e;
+    border-top-color: #9b8a6e;
+    border-left-color: #9b8a6e;
+    box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.6);
+    padding: 30px;
+}
+
+/* ========== СЕТКА С КАРТОЧКАМИ РЕСУРСОВ (Сетка 3 на 2) ========== */
+.resources-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 колонки в ряд */
+    gap: 30px;
+    margin-bottom: 40px;
+    margin-top: 20px;
+}
+
+/* Карточка ресурса */
+.resource-card {
+    background: rgba(26, 23, 20, 0.95);
+    border: 4px solid #4e3d28;
+    border-top-color: #7d6548;
+    border-left-color: #7d6548;
+    box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 15px;
+    transition: all 0.2s ease-in-out;
+}
+
+.resource-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 10px 10px 0 rgba(0, 0, 0, 0.6);
+    border-color: #44c3a1;
+    border-top-color: #83ebd1;
+    border-left-color: #83ebd1;
+}
+
+/* Стилизация под Рамку предметов (Item Frame) */
+.resource-icon-frame {
+    width: 90px;
+    height: 90px;
+    margin: 0 auto;
+    background: #2e2116; /* Цвет кожи внутри рамки */
+    border: 6px solid #705235; /* Деревянный ободок рамки */
+    box-shadow: inset 4px 4px 0 #1b130c, 3px 3px 0 #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.resource-img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    image-rendering: pixelated; /* Сохраняет резкость иконки без размытия */
+    transition: transform 0.2s ease;
+}
+
+.resource-card:hover .resource-img {
+    transform: scale(1.15) rotate(5deg);
+}
+
+/* Информация внутри карточки */
+.resource-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex-grow: 1;
+}
+
+.resource-info h3 {
+    font-size: 12px;
+    color: #ffdd88;
+    text-shadow: 2px 2px 0 #000;
+    line-height: 1.4;
+}
+
+.resource-info p {
+    font-size: 11px;
+    line-height: 1.6;
+    color: #cfc5b0;
+}
+
+/* Мета-теги */
+.resource-meta {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: auto; /* Прижимает теги к самому низу карточки */
+}
+
+.res-tag {
+    font-size: 9px;
+    padding: 4px 8px;
+    border: 2px solid #000;
+    color: #ffffff;
+    box-shadow: 1px 1px 0 rgba(0,0,0,0.5);
+}
+
+/* Цвета градиентов редкости (RPG стиль) */
+.fill-basic { background: #4a4a4a; }
+.fill-common { background: #3b5a2b; }
+.fill-iron { background: #557085; }
+.fill-rare { background: #2a6a8a; }
+.fill-epic { background: #7a2a8a; }
+.fill-legendary { background: #c28500; color: #fffb00; font-weight: bold; }
+.fill-diamond { background: #2a8a80; }
+
+/* ========== КНОПКА НАВЕРХ ========== */
+.to-top {
+    position: fixed;
+    bottom: 20px; right: 20px;
+    background: #2a241e;
+    color: #ffdd88;
+    padding: 10px 14px;
+    border: 3px solid #7a6a4a;
+    border-bottom-color: #1a1510;
+    border-right-color: #1a1510;
+    box-shadow: 4px 4px 0 #000;
+    text-decoration: none;
+    z-index: 999;
+}
+
+/* ========== ФУТЕР ========== */
+footer {
+    background-image: url('https://i.pinimg.com/736x/fe/3b/aa/fe3baaa01a6c3049fef5a09232262d23.jpg');
+    background-repeat: repeat;
+    border-top: 6px solid #5a4a2a;
+    padding: 35px 0;
+    position: relative;
+}
+
+footer::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.75);
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 2;
+    gap: 20px;
+}
+
+.footer-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 10px 16px;
+    border: 2px solid #6b5a3e;
+    font-size: 9px;
+}
+
+.footer-text-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.footer-author { color: #ffcc66; }
+.footer-project-type { color: #b0a88a; }
+.footer-icon { width: 28px; height: 28px; image-rendering: pixelated; }
+.footer-social { display: flex; gap: 12px; }
+.social-icon { width: 32px; height: 32px; image-rendering: pixelated; filter: drop-shadow(2px 2px 0 #000); }
+
+/* ========== АДАПТИВНОСТЬ ========== */
+@media (max-width: 992px) {
+    .resources-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 колонки на планшетах */
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header__inner, .footer-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    .nav { justify-content: center; }
+}
+
+@media (max-width: 600px) {
+    .resources-grid {
+        grid-template-columns: 1fr; /* 1 колонка на смартфонах */
+    }
+}
+
+::selection {
+    background: #44c3a1;
+    color: #1a1a1a;
+}

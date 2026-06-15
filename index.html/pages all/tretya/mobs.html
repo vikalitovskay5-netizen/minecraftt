@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Hub - Бестиарий Мобов</title>
+    <link rel="stylesheet" href="mobs.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Кнопка быстрой прокрутки наверх -->
+    <a href="#" class="to-top">▲</a>
+
+    <!-- ========== ХЕДЕР (Относительные пути для папки tretya) ========== -->
+    <header>
+        <div class="container">
+            <div class="header__inner">
+                <div class="header__logo">
+                    <a href="../../index.html"> Minecraft Hub</a>
+                </div>
+                <nav class="nav">
+                    <a class="nav__link" href="../../index.html">Главная</a>
+                    <a class="nav__link" href="../osnovnaya/biomes.html">Биомы</a>
+                    <a class="nav__link" href="../vtoraya/mods.html">Моды</a>
+                    <a class="nav__link active" href="mobs.html">Мобы</a>
+                    <a class="nav__link" href="../chetvertaya/resources.html">Ресурсы</a>
+                    <a class="nav__link" href="../pataya/guides.html">Гайды</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+<!-- ========== ОСНОВНОЙ КОНТЕНТ ========== -->
+    <main>
+        <div class="container">
+            
+            <!-- Шапка бестиария -->
+            <div class="hero-text-box" style="margin-bottom: 30px; text-align: center;">
+                <h1>👾 Бестиарий: Существа Minecraft</h1>
+            </div>
+
+            <!-- Вводный блок -->
+            <div class="container1">
+                <h3>Полный гид по обитателям кубических измерений</h3>
+                <p>Мир Minecraft наполнен самыми разными созданиями. Одни из них абсолютно безобидны и приносят пользу, помогая добывать ресурсы или еду. Другие — поджидают в темных пещерах и выходят на охоту с наступлением ночи. Изучите характеристики ключевых мобов, их запас здоровья, слабые места и ценный лут, чтобы всегда быть готовым к встрече!</p>
+            </div>
+
+            <!-- ================= СЕКЦИЯ 1: ДРУЖЕЛЮБНЫЕ (6 карточек, 2 ряда) ================= -->
+            <h2 style="margin-top: 40px; margin-bottom: 20px;">🐷 Дружелюбные и мирные</h2>
+            <div class="mobs-gallery">
+                
+                <!-- Корова -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img class="gallery-image" src="https://i.pinimg.com/736x/c0/1f/64/c01f6419b8458769bbb1181142b6b573.jpg" alt="Корова">
+                    </div>
+                    <div class="gallery-content">
+                        <h3>🐮 Корова</h3>
+                        <p>Один из самых полезных домашних мобов. Спавнятся группами на травяных биомах. Их можно разводить с помощью пшеницы для создания кожи и говядины.</p>
+                        <div class="mob-stats">
+                            <p><strong>❤️ Здоровье:</strong> 10 (5 сердец)</p>
+                            <p><strong>📦 Дроп:</strong> Кожа, Сырая говядина, Молоко</p>
+                        </div>
+                        <div class="mob-tags">
+                            <span class="tag">🥛 Молоко</span>
+                            <span class="tag">🌾 Скот</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Волк -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img class="gallery-image" src="https://i.pinimg.com/1200x/4e/c3/12/4ec312596c6e2244849d52ea61753fbc.jpg" alt="Волк">
+                    </div>
+                    <div class="gallery-content">
+                        <h3>🐺 Волк (Собака)</h3>
+                        <p>Нейтральный моб, обитающий в тайге и лесах. Если покормить его костью, он станет преданным питомцем, сменит цвет ошейника и защитит от монстров.</p>
+                        <div class="mob-stats">
+                            <p><strong>❤️ Здоровье:</strong> 8 (дикий) / 20 (приручен)</p>
+                            <p><strong>📦 Дроп:</strong> Опыт</p>
+                        </div>
+                        <div class="mob-tags">
+                            <span class="tag">🦴 Кость</span>
+                            <span class="tag">🛡️ Защитник</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Деревенский житель -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img class="gallery-image" src="https://i.pinimg.com/1200x/4a/a4/7c/4aa47cce67cba867034db02e6376a71f.jpg" alt="Житель">
+                    </div>
+                    <div class="gallery-content">
+                        <h3>🧑‍🌾 Деревенский житель</h3>
+                        <p>Мирные обитатели деревень. С ними можно вести активную торговлю, предлагая изумруды в обмен на редкое оружие, броню, чародейские книги и еду.</p>
+                        <div class="mob-stats">
+                            <p><strong>❤️ Здоровье:</strong> 20 (10 сердец)</p>
+                            <p><strong>📦 Дроп:</strong> Нет (только торговля)</p>
+                        </div>
+                        <div class="mob-tags">
+                            <span class="tag">💎 Торговля</span>
+                            <span class="tag">🏘️ Деревня</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Овца -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img class="gallery-image" src="https://i.pinimg.com/236x/96/af/6c/96af6c19e95ddc3e16a97a9df7506a35.jpg" alt="Овца">
+                    </div>
+                    <div class="gallery-content">
+                        <h3>🐑 Овца</h3>
+                        <p>Источник шерсти и баранины. Шерсть можно состричь ножницами, не убивая моба, и перекрасить в любой из 16 доступных цветов для декора.</p>
+                        <div class="mob-stats">
+                            <p><strong>❤️ Здоровье:</strong> 8 (4 сердца)</p>
+                            <p><strong>📦 Дроп:</strong> Шерсть, Сырая баранина</p>
+                        </div>
+                        <div class="mob-tags">
+                            <span class="tag">🧶 Шерсть</span>
+                            <span class="tag">✂️ Ножницы</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Железный голем -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img class="gallery-image" src="https://i.pinimg.com/736x/fa/ed/ad/faedadd7859444eb8dd397a925c1e0cd.jpg" alt="Железный голем">
+                    </div>
+                    <div class="gallery-content">
+                        <h3>🤖 Железный голем</h3>
+                        <p>Живой защитник жителей. Автоматически спавнится в деревнях или может быть собран игроком вручную из 4 железных блоков и тыквы.</p>
+                        <div class="mob-stats">
+                            <p><strong>❤️ Здоровье:</strong> 100 (50 сердец)</p>
+                            <p><strong>📦 Дроп:</strong> Железные слитки, Мак</p>
+                        </div>
+                        <div class="mob-tags">
+                            <span class="tag">🧱 Железо</span>
+                            <span class="tag">⚔️ Защита</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Аксолотль -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img class="gallery-image" src="https://i.pinimg.com/736x/2b/74/ca/2b74ca04484d5b63b455ca27f29e5225.jpg" alt="Аксолотль">
+                    </div>
+                    <div class="gallery-content">
+                        <h3>🦎 Аксолотль</h3>
+                        <p>Милое водное существо, обитающее в пышных пещерах. Помогает игроку в подводных битвах, умеет притворяться мертвым для регенерации здоровья.</p>
+                        <div class="mob-stats">
+                            <p><strong>❤️ Здоровье:</strong> 14 (7 сердец)</p>
+                            <p><strong>📦 Дроп:</strong> Опыт</p>
+                        </div>
+                        <div class="mob-tags">
+                            <span class="tag">🌊 Океан</span>
+                            <span class="tag">🧪 Реген</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ================= СЕКЦИЯ 2: ВРАЖДЕБНЫЕ (6 карточек, 2 ряда) ================= -->
+            <h2 style="margin-top: 50px; margin-bottom: 20px;">💀 Враждебные монстры</h2>
+            <div class="mobs-gallery">
+
+                <!-- Зомби -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img class="gallery-image" src="https://i.pinimg.com/1200x/f8/e3/cd/f8e3cd84d72424309729337fa98f3c40.jpg" alt="Зомби">
+                    </div>
+                    <div class="gallery-content">
+                        <h3>🧟 Зомби</h3>
+                        <p>Самый распространенный ночной монстр. Медленно преследует игрока, сгорает под прямыми лучами солнца. Иногда спавнится в броне или с оружием.</p>
+                        <div class="mob-stats">
+                            <p><strong>❤️ Здоровье:</strong> 20 (10 сердец)</p>
+                            <p><strong>📦 Дроп:</strong> Гнилая плоть, Железо</p>
+                        </div>
+                        <div class="mob-tags">
+                            <span class="tag">☀️ Горит</span>
+                            <span class="tag">🥩 Плоть</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Крипер -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img class="gallery-image" src="https://i.pinimg.com/736x/8b/6e/38/8b6e38e1f37580ab1c10399e5e893b95.jpg" alt="Крипер">
+                    </div>
+                    <div class="gallery-content">
+                        <h3>🧨 Крипер</h3>
+                        <p>Бесшумный монстр-камикадзе. Подкрадывается со спины, начинает громко шипеть и взрывается через 1.5 секунды, уничтожая блоки вокруг.</p>
+                        <div class="mob-stats">
+                            <p><strong>❤️ Здоровье:</strong> 20 (10 сердец)</p>
+                            <p><strong>📦 Дроп:</strong> Порох, Музыкальная пластинка</p>
+                        </div>
+                        <div class="mob-tags">
+                            <span class="tag">💥 Взрыв</span>
+                            <span class="tag">💣 Порох</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Эндермен -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img class="gallery-image" src="https://i.pinimg.com/736x/c4/c6/1a/c4c61a3344e4903eae115da7d252b58e.jpg" alt="Эндермен">
+                    </div>
+                    <div class="gallery-content">
+                        <h3>👁️ Странник Края (Эндермен)</h3>
+                        <p>Высокое темное существо. Нейтрален, пока вы не посмотрите ему прямо в глаза. Умеет телепортироваться и переносить блоки. Боится воды.</p>
+                        <div class="mob-stats">
+                            <p><strong>❤️ Здоровье:</strong> 40 (20 сердец)</p>
+                            <p><strong>📦 Дроп:</strong> Жемчуг Края</p>
+                        </div>
+                        <div class="mob-tags">
+                            <span class="tag">🔮 Телепорт</span>
+                            <span class="tag">💧 Вода</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Скелет -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img class="gallery-image" src="https://i.pinimg.com/736x/f9/0e/d3/f90ed3e03160451a6bcb5c7121a2a960.jpg" alt="Скелет">
+                    </div>
+                    <div class="gallery-content">
+                        <h3>🏹 Скелет</h3>
+                        <p>Опасный дистанционный противник. Метко стреляет из лука, уклоняется от ближних атак. Как и зомби, сгорает на рассвете, если не стоит в воде.</p>
+                        <div class="mob-stats">
+                            <p><strong>❤️ Здоровье:</strong> 20 (10 сердец)</p>
+                            <p><strong>📦 Дроп:</strong> Кости, Стрелы, Поломанный лук</p>
+                        </div>
+                        <div class="mob-tags">
+                            <span class="tag">🎯 Лук</span>
+                            <span class="tag">☠️ Скелет</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Паук -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img class="gallery-image" src="https://i.pinimg.com/1200x/60/97/22/6097225d2e0846dd12d38fb9a70e2b81.jpg" alt="Паук">
+                    </div>
+                    <div class="gallery-content">
+                        <h3>🕷️ Паук</h3>
+                        <p>Быстрый моб, способный карабкаться по вертикальным стенам и прыгать на игрока. Враждебен только ночью или в темных пещерах.</p>
+                        <div class="mob-stats">
+                            <p><strong>❤️ Здоровье:</strong> 16 (8 сердец)</p>
+                            <p><strong>📦 Дроп:</strong> Нить, Паучий глаз</p>
+                        </div>
+                        <div class="mob-tags">
+                            <span class="tag">🕸️ Нити</span>
+                            <span class="tag">🧗 Стена</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Гаст -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img class="gallery-image" src="https://i.pinimg.com/736x/b5/94/52/b5945269c5a635864d8139fff411f564.jpg" alt="Гаст">
+                    </div>
+                    <div class="gallery-content">
+                        <h3>👻 Гаст</h3>
+                        <p>Огромный летающий белый куб, обитающий в Нижнем мире. Издает плачущие звуки и стреляет взрывающимися огненными шарами, которые можно отбить мечом.</p>
+                        <div class="mob-stats">
+                            <p><strong>❤️ Здоровье:</strong> 10 (5 сердец)</p>
+                            <p><strong>📦 Дроп:</strong> Слеза гаста, Порох</p>
+                        </div>
+                        <div class="mob-tags">
+                            <span class="tag">🔥 Ад</span>
+                            <span class="tag">🎈 Полет</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ================= СЕКЦИЯ 3: БОССЫ И МИНИ-БОССЫ (6 карточек, 2 ряда) ================= -->
+            <h2 style="margin-top: 50px; margin-bottom: 20px;">👑 Легендарные Боссы и Угрозы</h2>
+            <div class="mobs-gallery">
+
+                <!-- Дракон Края -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img class="gallery-image" src="https://i.pinimg.com/1200x/73/a5/c3/73a5c3753193cc28d5070e2f0d0514bb.jpg" alt="Дракон Края">
+                    </div>
+                    <div class="gallery-content">
+                        <h3>🐉 Дракон Края</h3>
+                        <p>Главный босс игры, обитающий в измерении Энд. Летает вокруг обсидиановых столбов и лечится от их кристаллов. Открывает титры после победы.</p>
+                        <div class="mob-stats">
+                            <p><strong>❤️ Здоровье:</strong> 200 (100 сердец)</p>
+                            <p><strong>📦 Дроп:</strong> Яйцо дракона, Гора опыта</p>
+                        </div>
+                        <div class="mob-tags">
+                            <span class="tag">🌌 Энд</span>
+                            <span class="tag">👑 Финал</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Иссушитель -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img class="gallery-image" src="https://i.pinimg.com/1200x/da/da/49/dada491b3d7257c451a7c8aad0c6f90a.jpg" alt="Иссушитель">
+                    </div>
+                    <div class="gallery-content">
+                        <h3>💀 Иссушитель</h3>
+                        <p>Призываемый трехглавый босс. Стреляет взрывающимися черепами, разрушает ландшафт и накладывает смертельный эффект «Иссушение».</p>
+                        <div class="mob-stats">
+                            <p><strong>❤️ Здоровье:</strong> 300 (150 сердец)</p>
+                            <p><strong>📦 Дроп:</strong> Звезда Нижнего мира</p>
+                        </div>
+                        <div class="mob-tags">
+                            <span class="tag">⏳ Эффект</span>
+                            <span class="tag">🌟 Звезда Ада</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Варден -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img class="gallery-image" src="https://i.pinimg.com/736x/48/9d/fa/489dfa11a3f0a057403c1c4b808031e2.jpg" alt="Варден">
+                    </div>
+                    <div class="gallery-content">
+                        <h3>🔊 Хранитель (Варден)</h3>
+                        <p>Жуткий слепой обитатель Древних городов глубоко под землей. Ориентируется исключительно по звукам и вибрациям. Обладает мощнейшей звуковой атакой.</p>
+                        <div class="mob-stats">
+                            <p><strong>❤️ Здоровье:</strong> 500 (250 сердец)</p>
+                            <p><strong>📦 Дроп:</strong> Скалк-шрикер</p>
+                        </div>
+                        <div class="mob-tags">
+                            <span class="tag">🦇 Слепой</span>
+                            <span class="tag">🔇 Стелс</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Древний страж -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img class="gallery-image" src="https://i.pinimg.com/1200x/60/38/6c/60386c4490f6f8941a9f93a315359684.jpg" alt="Древний страж">
+                    </div>
+                    <div class="gallery-content">
+                        <h3>👁️‍🗨️ Древний страж</h3>
+                        <p>Огромная циклопическая рыба-босс, охраняющая Океанский монумент. Накладывает на подплывающих игроков проклятие «Усталость от затяжной добычи».</p>
+                        <div class="mob-stats">
+                            <p><strong>❤️ Здоровье:</strong> 80 (40 сердец)</p>
+                            <p><strong>📦 Дроп:</strong> Губка, Осколок призмарина</p>
+                        </div>
+                        <div class="mob-tags">
+                            <span class="tag">🔱 Монумент</span>
+                            <span class="tag">🐟 Океан</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Разоритель -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img class="gallery-image" src="https://i.pinimg.com/1200x/d4/fe/71/d4fe718afc48d3736aab2303766eaef9.jpg" alt="Разоритель">
+                    </div>
+                    <div class="gallery-content">
+                        <h3>🐂 Разоритель</h3>
+                        <p>Гигантский бронированный бык, принимающий участие в финальных волнах налетов разбойников на деревни. Пробивает щиты и топчет грядки.</p>
+                        <div class="mob-stats">
+                            <p><strong>❤️ Здоровье:</strong> 100 (50 сердец)</p>
+                            <p><strong>📦 Дроп:</strong> Седло</p>
+                        </div>
+                        <div class="mob-tags">
+                            <span class="tag">🏹 Набег</span>
+                            <span class="tag">🐂 Зверь</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Пиглин-брут -->
+                <div class="gallery-card">
+                    <div class="gallery-image-wrapper">
+                        <img class="gallery-image" src="https://i.pinimg.com/736x/32/bf/a3/32bfa34a7e380efa827480b69824c70f.jpg" alt="Пиглин-брут">
+                    </div>
+                    <div class="gallery-content">
+                        <h3>🪓 Жестокий пиглин</h3>
+                        <p>Элитный страж Развалин бастиона в Незере. В отличие от обычных пиглинов, его нельзя отвлечь золотом. Нападает мгновенно с золотым топором.</p>
+                        <div class="mob-stats">
+                            <p><strong>❤️ Здоровье:</strong> 50 (25 сердец)</p>
+                            <p><strong>📦 Дроп:</strong> Золотой топор (редко)</p>
+                        </div>
+                        <div class="mob-tags">
+                            <span class="tag">🔥 Бастион</span>
+                            <span class="tag">🪓 Злость</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Финальный блок -->
+            <div class="container5" style="margin-top: 40px;">
+                <h2>⚔️ Готовься к бою с умом!</h2>
+                <p>Помните, что к каждому существу нужен свой подход. На крипера лучше идти со щитом или луком, эндермена легче бить, стоя в воде, а перед походом на боссов обязательно сварите зелья силы и исцеления и наложите лучшие чары на алмазный меч!</p>
+            </div>
+
+        </div>
+    </main>
+    <!-- ========== ФУТЕР ========== -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-info">
+                    <img src="https://i.pinimg.com/1200x/e9/d7/e9/e9d7e92c8dacf97a8ae3e13c614871ce.jpg" alt="Pickaxe" class="footer-icon">
+                    <div class="footer-text-group">
+                        <p>© 2026 Minecraft Hub. Все права защищены.</p>
+                        <p class="footer-author">Автор проекта: Виктория Литовская</p>
+                        <p class="footer-project-type">Учебный проект по HTML и CSS</p>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <a href="https://discord.com/invite/minecraft" target="_blank">
+                        <img src="https://i.pinimg.com/736x/ac/6f/86/ac6f86108ef0eabc52cd1397a01f5cce.jpg" alt="Discord" class="social-icon">
+                    </a>
+                    <a href="https://www.youtube.com/@minecraft" target="_blank">
+                        <img src="https://i.pinimg.com/736x/88/f1/c7/88f1c773e7f4ed2a3fc25564b37350c1.jpg" alt="YouTube" class="social-icon">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

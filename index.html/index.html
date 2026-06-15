@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Hub</title>
+    <!-- Подключение твоих файлов стилей -->
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="index.css">
+    
+    <!-- Шрифт для пиксельного стиля -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Кнопка быстрой прокрутки наверх -->
+    <a href="#" class="to-top">▲</a>
+
+    <header>
+        <div class="header">
+            <div class="container">
+                <div class="header__inner">
+                    <div class="header__logo">Minecraft Hub</div>
+                    <nav class="nav">
+                       <a class="nav__link" href="index.html">Главная</a>
+                        <a class="nav__link" href="pages all/osnovnaya/biomes.html">Биомы</a>
+                        <a class="nav__link" href="pages all/vtoraya/mods.html">Моды</a>
+                        <a class="nav__link" href="pages all/tretya/mobs.html">Мобы</a>
+                        <a class="nav__link" href="pages all/chetvertaya/resources.html">Ресурсы</a>
+                        <a class="nav__link" href="pages all/pataya/guides.html">Гайды</a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ПЕРВЫЙ ЭКРАН / HERO СЕКЦИЯ -->
+        <section class="hero">
+            <div class="container hero-wrapper">
+                <div class="hero-info">
+                    <div class="hero-text-box">
+                        <h1>Добро пожаловать в мир безграничных возможностей!</h1>
+                    </div>
+                    
+                    <div class="container1">
+                        <h3>В Minecraft единственное ограничение — ваша фантазия</h3>
+                        <p>Minecraft — это не просто игра, это целый мир, созданный из блоков, который позволяет вам строить, исследовать и выживать в бескрайних просторах. Здесь нет правил, кроме тех, которые вы сами себе установите. Хотите построить замок в облаках? Пожалуйста! Мечтаете создать ферму для выращивания редких растений? Легко! В Minecraft единственное ограничение — ваша фантазия. Сотни блоков, разнообразные биомы и бесконечные возможности для творчества делают эту игру идеальной площадкой для воплощения самых смелых идей. Независимо от того, хотите ли вы создавать сложные механизмы или просто наслаждаться красотой мира, Minecraft предоставляет вам все инструменты для реализации ваших мечтаний. Так что не стесняйтесь экспериментировать и создавать свой уникальный мир! Исследуйте огромные биомы, сражайтесь с опасными мобами, добывайте редкие ресурсы и создавайте невероятные постройки. На этом сайте вы найдёте полезную информацию о мире Minecraft, его обитателях, предметах и секретах.</p>
+                    </div>
+
+                    <div class="btn">
+                        <a href="#about" class="btn__link btn-primary">Начать путешествие</a>
+                        <a href="pages all/pataya/guides.html" class="btn__link btn-secondary">Изучить гайды</a>
+                    </div>
+                </div>
+
+                <!-- Пиксельный персонаж Стив для динамики -->
+                <div class="hero-character">
+                    <img src="https://i.pinimg.com/1200x/a5/95/c1/a595c194aeafecb2023062ae51aeb4dd.jpg" alt="Steve" class="steve-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- О MINECRAFT И ОСОБЕННОСТИ -->
+        <section class="container2" id="about">
+            <div class="container">
+                <h2>О Minecraft</h2>
+                <div class="about-main-box">
+                    <h3>Что такое Minecraft?</h3>
+                    <p>Minecraft — это популярная компьютерная игра в жанре «песочница», где игрок может исследовать открытый мир, добывать ресурсы, строить сооружения и выживать среди различных существ. Каждый мир в Minecraft уникален и создаётся случайным образом. Благодаря этому каждое новое приключение становится особенным и неповторимым.</p>
+                </div>
+                
+                <div class="container3">
+                    <h3>Особенности игры</h3>
+                    <ul class="minecraft-list">
+                        <li><span>🌍</span> Огромный открытый мир, состоящий из блоков.</li>
+                        <li><span>🏔️</span> Разнообразные биомы, включая леса, пустыни, горы и океаны.</li>
+                        <li><span>👾</span> Множество мобов, от дружелюбных животных до опасных монстров.</li>
+                        <li><span>🏗️</span> Бесконечные возможности для творчества и строительства.</li>
+                        <li><span>🎮</span> Режимы игры: выживание, творческий режим и приключенческий режим.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- НОВАЯ ИНФОРМАТИВНАЯ ТАБЛИЦА ПРОЧНОСТИ -->
+        <section class="tools-table-section" id="tools">
+            <div class="container">
+                <h2>⚒️ Прочность инструментов</h2>
+                <div class="table-responsive">
+                    <table class="minecraft-table">
+                        <thead>
+                            <tr>
+                                <th>Материал</th>
+                                <th>Инструмент</th>
+                                <th>Прочность (ударов)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>🪵 Дерево</td>
+                                <td>Деревянная кирка</td>
+                                <td>59</td>
+                            </tr>
+                            <tr>
+                                <td>🪨 Камень</td>
+                                <td>Каменная кирка</td>
+                                <td>131</td>
+                            </tr>
+                            <tr>
+                                <td>🪙 Железо</td>
+                                <td>Железная кирка</td>
+                                <td>250</td>
+                            </tr>
+                            <tr>
+                                <td>💎 Алмаз</td>
+                                <td>Алмазная кирка</td>
+                                <td>1561</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ПОЧЕМУ МИЛЛИОНЫ ВЫБИРАЮТ MINECRAFT -->
+        <div class="container4">
+    <h2>Почему миллионы выбирают Minecraft?</h2>
+    <div class="reasons-grid">
+        <div class="reason-card">
+            <div class="reason-icon">🧱</div>
+            <h3>Свобода творчества</h3>
+            <p>Создавайте всё что угодно: от небольшого дома до огромного города или даже целой страны.</p>
+        </div>
+        <div class="reason-card">
+            <div class="reason-icon">🌍</div>
+            <h3>Огромный мир</h3>
+            <p>Исследуйте леса, пустыни, океаны, горы, пещеры и множество других биомов.</p>
+        </div>
+        <div class="reason-card">
+            <div class="reason-icon">🧟‍♂️</div>
+            <h3>Разнообразные мобы</h3>
+            <p>Сражайтесь с различными мобами, от мирных животных до опасных монстров.</p>
+        </div>
+        <div class="reason-card">
+            <div class="reason-icon">🎮</div>
+            <h3>Разные режимы игры</h3>
+            <p>Выбирайте между режимами выживания, творчества и приключений.</p>
+        </div>
+        <div class="reason-card">
+            <div class="reason-icon">⚙️</div>
+            <h3>Редстоун и механизмы</h3>
+            <p>Создавайте автоматические фермы, ловушки, секретные двери и сложные механизмы с помощью редстоуна.</p>
+        </div>
+        <div class="reason-card">
+            <div class="reason-icon">🔄</div>
+            <h3>Постоянные обновления</h3>
+            <p>Игра регулярно получает новые биомы, блоки, мобов и возможности, благодаря чему всегда остаётся интересной.</p>
+        </div>
+    </div>
+</div>
+
+        <!-- ИНТЕРЕСНЫЕ ФАКТЫ -->
+        <section class="container5" id="facts">
+            <div class="container">
+                <h2>Интересные факты о Minecraft</h2>
+                <div class="facts-content">
+                    <p class="facts-intro">Присоединяйтесь к миллионам игроков по всему миру и погрузитесь в увлекательный мир Minecraft. Независимо от того, новичок вы или опытный игрок, здесь всегда найдется что-то новое и интересное для вас. Создавайте, исследуйте, сражайтесь и наслаждайтесь бесконечными возможностями, которые предлагает эта удивительная игра. Не упустите шанс стать частью этого невероятного сообщества и начать своё собственное приключение уже сегодня!</p>
+                    <ul class="minecraft-list facts-list">
+                        <li><span>📜</span> Minecraft была создана в 2011 году шведским программистом Дином Бергом.</li>
+                        <li><span>🎓</span> Игра была первоначально разработана как проект для студента-программиста.</li>
+                        <li><span>📈</span> Minecraft является одной из самых продаваемых игр всех времён.</li>
+                        <li><span>📦</span> В Minecraft существует более 100 различных блоков и предметов.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ИНТЕРАКТИВНАЯ ФОРМА ОБРАТНОЙ СВЯЗИ / ОТЗЫВОВ -->
+        <section class="feedback" id="feedback">
+            <div class="container">
+                <h2>📬 Оставить отзыв / Задать вопрос</h2>
+                <div class="feedback-container">
+                    <form class="minecraft-form" onsubmit="event.preventDefault(); alert('Ваш отзыв успешно отправлен в архив Края!');">
+                        <div class="form-group">
+                            <input type="text" class="form-input" placeholder="Ваш игровой никнейм" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-input form-textarea" placeholder="Напишите ваш отзыв или гайд, которым хотите поделиться..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit-form">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-info">
+                    <img src="https://i.pinimg.com/1200x/e9/d7/e9/e9d7e92c8dacf97a8ae3e13c614871ce.jpg" alt="Pickaxe" class="footer-icon">
+                    <div class="footer-text-group">
+                        <p>© 2026 Minecraft Hub. Все права защищены.</p>
+                        <p class="footer-author">Автор проекта: Виктория Литовская</p>
+                        <p class="footer-project-type">Учебный проект по HTML и CSS</p>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <a href="https://discord.com/invite/minecraft" target="_blank">
+                        <img src="https://i.pinimg.com/736x/ac/6f/86/ac6f86108ef0eabc52cd1397a01f5cce.jpg" alt="Discord" class="social-icon">
+                    </a>
+                    <a href="https://www.youtube.com/@minecraft" target="_blank">
+                        <img src="https://i.pinimg.com/736x/88/f1/c7/88f1c773e7f4ed2a3fc25564b37350c1.jpg" alt="YouTube" class="social-icon">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
